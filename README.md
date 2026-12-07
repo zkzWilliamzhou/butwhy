@@ -29,9 +29,7 @@ linters and context profilers are likewise crowded categories.
 No tool located in a **bounded search** on 2026-11-07 produces a *local,
 pure-stdlib, command-level, one-factor experiment record* with a hash-chained
 evidence ledger. That is the narrow gap `butwhy` occupies. Global novelty is
-**unprovable** from a bounded search, and a 100k-star target is a distribution
-outcome, not an engineering guarantee — see `reviews/` for the disclosed
-ideation matrix and adversarial grill.
+**unprovable** from a bounded search.
 
 ---
 
@@ -202,8 +200,6 @@ chain.
    such scenarios are marked infeasible rather than faked.
 7. `python -c` / `sh -c` style commands are denied by policy. Put the code in a
    checked-in script inside the tree.
-8. The 100k-star ambition is not a technical milestone. Popularity depends on
-   distribution, timing and maintenance that this repository cannot guarantee.
 
 ---
 
